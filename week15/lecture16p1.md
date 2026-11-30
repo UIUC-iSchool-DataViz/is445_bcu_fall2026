@@ -26,11 +26,11 @@ Look at all the stuff we covered!
 ## Reminders about Final, Part 3
 
 Due dates:
- 1. First draft of Part 3 (3.1) -- due Apr 29, will get feedback course participants 
- 1. Post your link in the Canvas forum to get feedback from classmates -- Apr 29 (**all group members must do this**)
- 1. Provide feedback for 3 randomly assigned classmates -- due May 6
- 1. Final chance to resubmit your Part 3 (3.4) -- May 8
- 1. Submit video about final project -- May 8
+ 1. First draft of Part 3 (3.1) -- due DUE_FINAL_PART3_1, will get feedback course participants 
+ 1. Post your link in the Canvas forum to get feedback from classmates -- DUE_FINAL_PART3_2 (**all group members must do this**)
+ 1. Provide feedback for 3 randomly assigned classmates -- due DUE_FINAL_PART3_3
+ 1. Final chance to resubmit your Part 3 (3.4) -- DUE_FINAL_PART3_4
+ 1. Submit video about final project -- DUE_FINAL_PART3_5
  
 **Please be aware these are hard deadlines -- no extensions, no late assignments available**
  
@@ -43,6 +43,20 @@ your "first" part 3 submission CAN be a work in progress -- you can outline what
 
 
 first I'm gonna start with some resource of where to go from here
+
+---
+
+## Update on Final, Part 2 Due Date!
+
+Part 2 of the Final Project is now due: DUE_FINAL_PART2
+
+---
+
+## Update on Final, Part 2 Due Date!
+
+Part 2 of the Final Project is now due: DUE_FINAL_PART2
+
+**Double check your entry!  Some submissions have been deleted!**
 
 ---
 
@@ -157,11 +171,11 @@ also recall that the maximum you can get on the homework is 100% of that categor
 ## Announcements and Reminders: Part 3
 
 Due dates:
- 1. First draft of Part 3 (3.1) -- due Apr 29, will get feedback course participants 
- 1. Post your link in the Canvas forum to get feedback from classmates -- Apr 29 (**all group members must do this**)
- 1. Provide feedback for 3 randomly assigned classmates -- due May 6
- 1. Final chance to resubmit your Part 3 (3.4) -- May 8
- 1. Submit video about final project -- May 8
+ 1. First draft of Part 3 (3.1) -- due DUE_FINAL_PART3_1, will get feedback course participants 
+ 1. Post your link in the Canvas forum to get feedback from classmates -- DUE_FINAL_PART3_2 (**all group members must do this**)
+ 1. Provide feedback for 3 randomly assigned classmates -- due DUE_FINAL_PART3_3
+ 1. Final chance to resubmit your Part 3 (3.4) -- DUE_FINAL_PART3_4
+ 1. Submit video about final project -- DUE_FINAL_PART3_5
  
 **Please be aware these are hard deadlines -- no extensions, no late assignments available**
   
