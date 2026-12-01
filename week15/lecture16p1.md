@@ -35,7 +35,9 @@ Due dates:
 **Please be aware these are hard deadlines -- no extensions, no late assignments available**
  
 note:
-go to pages!!
+**go to pages!!**
+
+emphasize needing to have a story!
 
 because we have to get grades in by a certain time, these due dates are hard ones -- no extensions.
 
